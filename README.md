@@ -1,34 +1,38 @@
 # Meet Me at Dusk
 
-A pixel-art 2D platformer set in a lantern-lit medieval town at dusk. Guide your character through the shadowed streets, collect coins and treasure chests, and leap across dangerous platforms while avoiding spike pits and blade traps.
+A pixel-art 2D platformer set in a lantern-lit medieval town at dusk. Guide your character through shadowed streets, collect coins and treasure, and cross dangerous platforms while avoiding spike pits and blade traps.
 
-## Project
+[▶ Watch or download the gameplay demo](https://github.com/shaahinnn/Meet-Me-at-Dusk/releases/download/demo-v1.0/Meet.me.at.the.dusk.mp4)
 
-- Engine: Unity
-- Genre: 2D platformer
-- Visual style: Pixel art
-- Project folders: `Assets`, `Packages`, and `ProjectSettings`
+## Project details
 
-Open the project folder in Unity Hub using a compatible Unity editor version.
+- **Engine:** Unity
+- **Genre:** 2D platformer
+- **Visual style:** Pixel art
 
-## Gameplay Demo
+## Gameplay systems
 
-[▶ Watch or download the Meet Me at Dusk gameplay demo (MP4)](https://github.com/shaahinnn/Meet-Me-at-Dusk/releases/download/demo-v1.0/Meet.me.at.the.dusk.mp4)
+- Character movement and platforming
+- Coins and treasure chests
+- Platforms and environmental hazards
+- Settings and gameplay UI
 
 ## Screenshots
 
 ### Title screen
-
 ![Meet Me at Dusk title screen](Screenshots/title-screen.png)
 
 ### Exploring the town
-
 ![Player exploring the dusk-lit town with coin and treasure counters](Screenshots/gameplay-town.png)
 
 ### Town market
-
 ![Player beside a market stall in the medieval town](Screenshots/gameplay-market.png)
 
 ### Platforming hazards
-
 ![Player crossing platforms above spike pits and blade traps](Screenshots/gameplay-hazards.png)
+
+## Open the project
+
+1. Clone or download this repository.
+2. Open the project folder in Unity Hub.
+3. Use the Unity Editor version listed in `ProjectSettings/ProjectVersion.txt`.
