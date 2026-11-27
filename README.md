@@ -2,7 +2,7 @@
 
 A pixel-art 2D platformer set in a lantern-lit medieval town at dusk. Guide your character through shadowed streets, collect coins and treasure, and cross dangerous platforms while avoiding spike pits and blade traps.
 
-[▶ Watch or download the gameplay demo](https://github.com/shaahinnn/Meet-Me-at-Dusk/releases/download/demo-v1.0/Meet.me.at.the.dusk.mp4)
+**[▶ Watch or download the gameplay demo](https://github.com/shaahinnn/Meet-Me-at-Dusk/releases/download/demo-v1.0/Meet.me.at.the.dusk.mp4)**
 
 ## Project details
 
@@ -16,6 +16,13 @@ A pixel-art 2D platformer set in a lantern-lit medieval town at dusk. Guide your
 - Coins and treasure chests
 - Platforms and environmental hazards
 - Settings and gameplay UI
+
+## Technical breakdown
+
+- **Player movement:** `MovementControlNew` reads movement and jump input, updates a `Rigidbody2D`, and switches the Animator between idle and walk. Jumping is gated by contact with the Ground layer.
+- **Interactions:** Coin and chest triggers update score and play feedback; the lift interaction triggers its animation and enables the chain collider.
+- **Hazards:** `TrapDetect` responds to trap collisions with game-over UI and audio.
+- **Challenge:** Coordinate platforming controls with multiple interaction types. Movement, pickups, lift behavior, and trap outcomes are split into dedicated gameplay components.
 
 ## Screenshots
 
